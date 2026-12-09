@@ -13,7 +13,7 @@ permalink: /
 </p>
 
 <p align="center">
-    <a href="https://discord.gg/Rx9CZX4sjG"><img class="inline" src="https://img.shields.io/discord/1089846386566111322" alt="Discord"></a>
+    <a href="https://discord.gg/3bRsXswsfv"><img class="inline" src="https://img.shields.io/discord/1089846386566111322" alt="Discord"></a>
     <a href="https://mastodon.gamedev.place/@krazyjakee"><img class="inline" src="https://img.shields.io/mastodon/follow/110106863700290562?domain=mastodon.gamedev.place" alt="Mastodon"></a>
     <a href="https://www.youtube.com/@GodotNodot"><img class="inline" src="https://img.shields.io/youtube/channel/subscribers/UColWkNMgHseKyU7D1QGeoyQ" alt="Youtube"></a>
     <a href="https://github.com/sponsors/krazyjakee"><img class="inline" src="https://img.shields.io/github/sponsors/krazyjakee" alt="GitHub Sponsors"></a>
